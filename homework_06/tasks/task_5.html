@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>task_5</title>
+    </head>
+    <body>
+        <!-- 17. У комп’ютер вводяться по черзі дані про зріст N учнів класу.
+        Визначити середній зріст учнів класу. -->
+
+        <script>
+              let students = parseInt(prompt(`Введіть кількість учнів:`, "2"));
+              let sum = 0;
+
+             for (let i = 0; i < students; i++) {
+                sum += +prompt(`Зріст учня №${i + 1}:`);
+            }
+
+          document.write("Середній зріст: " + (sum / students).toFixed(2));
+        </script>
+    </body>
+</html>

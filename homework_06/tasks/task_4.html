@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>task_4</title>
+	</head>
+
+	<body>
+		<!-- З клавіатури поступово вводяться числа. Знайти суму перших N(5) парних чисел. -->
+		<script>
+			 let sum = 0
+                let count = 0
+                const N = 5
+
+                while (count < N) {
+                  const userInput = prompt(`Знайдено парних: ${count}/${N}. Введіть число:`);
+                  if (userInput === null) break
+
+                  const userNum = parseInt(userInput);
+
+                  if (!isNaN(userNum) && userNum % 2 === 0) {
+                    count++
+                    sum += userNum
+                  }
+                }
+                document.write(`Сума парних чисел: ${sum}`)
+		</script>
+	</body>
+</html>
