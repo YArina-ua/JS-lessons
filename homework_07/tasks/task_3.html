@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>task_3</title>
+    </head>
+    <body>
+
+        <!-- Задача 2. Створити функцію, яка за номером дня дозволяє з’ясувати чи є
+        цей день робочим. -->
+
+        <script>
+        function checkWorkDay(dayNumber) {
+      if (dayNumber < 1 || dayNumber > 7) {
+    return "Некоректний номер дня (має бути від 1 до 7)";
+      }
+   else if (dayNumber >= 1 &&  dayNumber <= 5){
+    return "Робочий день!! Іди працюй!!!";
+   }
+   else {
+     return "Вихідний, можеш розслабити свої булочки))";
+   }
+}   
+const youDayNum = parseInt(prompt(`Введіть номер дня від 1 до 7`, '4'));
+    document.write(checkWorkDay(youDayNum));  
+  
+        </script>
+    </body>
+</html>

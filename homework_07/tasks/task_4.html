@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task_4</title>
+  </head>
+
+  <body>
+    <!-- Задача 3. Створити окремі функції, які для 4 чисел знаходять:
+1)суму;
+2)добуток;
+3)середнє арифметичне;
+4)мінімальне значення.  -->
+
+    <script>
+    const a = parseInt(prompt(`Введіть перше число`, '1'));
+    const b = parseInt(prompt(`Введіть друге число`, '1'));
+    const c = parseInt(prompt(`Введіть третє число`, '1'));
+
+      // 1) Функція для знаходження суми
+function getSum(a, b, c) {
+  return a + b + c;
+}
+document.write(`Сума введених чисел: ${getSum(a, b, c)}<br>`);
+
+// 2) Функція для знаходження добутку
+function getProduct(a, b, c) {
+  return (a * b * c);
+}
+document.write(`Добуток введених чисел: ${getProduct(a, b, c)}<br>`);
+
+// 3) Функція для знаходження середнього арифметичного
+function getAverage(a, b, c) {
+  return (a + b + c) / 3;
+}
+document.write(`Середнє арифметичне значення введених чисел: ${getAverage(a, b, c)}<br>`);
+
+// 4) Функція для знаходження мінімального значення
+function getMin(a, b, c) {
+  return Math.min(a, b, c);
+}
+document.write(`Мінімальне значення введених чисел: ${getMin(a, b, c)}<br>`);
+
+    
+		</script>
+  </body>
+</html>

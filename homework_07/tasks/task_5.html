@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>task_5</title>
+    </head>
+    <body>
+        <!-- Задача 4. Створити функцію, яка для 3 заданих чисел знаходить одночасно 
+         декілька результатів: кількість парних, кількість додатних, кількість більших за 100. -->
+
+        <script>
+            const a = parseInt(prompt(`Введіть перше число`, '1'));
+            const b = parseInt(prompt(`Введіть друге число`, '1'));
+            const c = parseInt(prompt(`Введіть третє число`, '1'));
+
+       function yourNumbers(a, b, c) {
+         let evenNum = 0;
+         let positiveNum = 0;
+         let bigNum = 0;
+
+      
+         if (a % 2 === 0) evenNum++;
+         if (a > 0) positiveNum++;
+         if (a > 100) bigNum++;
+
+  
+         if (b % 2 === 0) evenNum++;
+         if (b > 0) positiveNum++;
+         if (b > 100) bigNum++;
+
+ 
+        if (c % 2 === 0) evenNum++;
+        if (c > 0) positiveNum++;
+        if (c > 100) bigNum++;
+
+ 
+      return {
+       even: evenNum,
+       positive: positiveNum,
+       greater: bigNum
+      }; 
+    }
+       const result = yourNumbers(a, b, c);
+
+      document.write(`<h3>Введені числа: ${a}, ${b}, ${c}</h3>`);
+      document.write(`Кількість парних: ${result.even} <br>`);
+      document.write(`Кількість додатних: ${result.positive} <br>`);
+      document.write(`Кількість більших за 100: ${result.greater} <br>`);
+        </script>
+    </body>
+</html>

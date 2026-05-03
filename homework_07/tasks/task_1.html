@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>task_1</title>
+	</head>
+	<body>
+		<!-- Задача 0. Створити функцію, яка за номером місяця повертає пору року, до якої
+		відноситься цей місяць. -->
+
+		<script>
+			
+			function getSeason(month) {
+        switch(month) {
+        case 12: case 1: case 2:
+            return "Зима";
+        case 3: case 4: case 5:
+            return "Весна";
+        case 6: case 7: case 8:
+            return "Літо";
+        case 9: case 10: case 11:
+            return "Осінь";
+        default:
+            return "Некоректний номер місяця";
+        }
+     }	
+    
+    const userMonthNum = parseInt(prompt(`Введіть номер місяця від 1 до 12`, '4'));
+	document.writeln(getSeason(userMonthNum))
+	
+
+		</script>
+
+	</body>
+</html>
